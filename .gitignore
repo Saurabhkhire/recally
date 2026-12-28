@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.vercel/
+# Backups hold your private contacts. Never commit them.
+recallly-*.json
+recallly-*.zip
